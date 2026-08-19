@@ -2,7 +2,7 @@
 
 **An AI-powered agriculture assistant and organization for Indian farmers.**
 
-FarmMitra ("Farm + Mitra" â€” "friend of the farm") helps farmers manage their fields, get weather-linked advisories, diagnose crop pests, track mandi (market) prices, check government scheme eligibility, and chat with an AI assistant â€” in Hindi, English, or Hinglish ,many regional language 22+.
+KRISHINOVA ("New beginnings of Agriculture" â€” "friend of the farm") helps farmers manage their fields, get weather-linked advisories, diagnose crop pests, track mandi (market) prices, check government scheme eligibility, and chat with an AI assistant â€” in Hindi, English, or Hinglish ,many regional language 22+.
 
 This repository follows the **Everything Claude Code** development philosophy: an AI-first project layout with reusable agents, skills, project memory, and rules that let Claude (and human contributors) work on this codebase consistently and safely.
 
