@@ -1,4 +1,4 @@
-# ðŸŒ¾ FarmMitra AI
+# ðŸŒ¾ KRISHINOVA AI
 
 **An AI-powered agriculture assistant and organization for Indian farmers.**
 
